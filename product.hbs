@@ -1,0 +1,9 @@
+<ul>
+  {{#each products}}
+    <li data-id="{{id}}">
+      <h3>{{name}} ({{price}}$)</h3>
+      <p>{{description}}</p>
+      <button class="delete-btn">Delete</button>
+    </li>
+  {{/each}}
+</ul>
